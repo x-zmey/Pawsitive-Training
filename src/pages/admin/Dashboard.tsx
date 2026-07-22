@@ -35,16 +35,16 @@ export function Dashboard() {
   );
 
   const statCards = [
-    { label: "Total Clients", value: stats?.totalClients ?? 0, icon: Users, color: "text-primary" },
-    { label: "Active Bookings", value: stats?.activeBookings ?? 0, icon: Calendar, color: "text-secondary" },
-    { label: "Revenue", value: formatCurrency(stats?.revenue ?? 0), icon: DollarSign, color: "text-success" },
-    { label: "Classes This Week", value: stats?.classesThisWeek ?? 0, icon: BookOpen, color: "text-primary" },
+    { label: "Total Clients", value: stats?.totalClients ?? 0, icon: Users, color: "text-forest" },
+    { label: "Active Bookings", value: stats?.activeBookings ?? 0, icon: Calendar, color: "text-amber" },
+    { label: "Revenue", value: formatCurrency(stats?.revenue ?? 0), icon: DollarSign, color: "text-emerald" },
+    { label: "Classes This Week", value: stats?.classesThisWeek ?? 0, icon: BookOpen, color: "text-forest" },
   ];
 
   return (
     <div>
       <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
-        <h1 className="font-heading text-2xl md:text-3xl font-bold text-primary mb-6">Dashboard</h1>
+        <h1 className="font-heading text-2xl md:text-3xl font-bold text-forest mb-6">Dashboard</h1>
       </motion.div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
@@ -54,10 +54,10 @@ export function Dashboard() {
               <CardContent className="p-5">
                 <div className="flex items-center justify-between">
                   <div>
-                    <p className="text-sm text-text-light">{stat.label}</p>
+                    <p className="text-sm text-slate">{stat.label}</p>
                     <p className="text-2xl font-bold mt-1">{stat.value}</p>
                   </div>
-                  <div className={`w-11 h-11 rounded-lg bg-warm flex items-center justify-center ${stat.color}`}>
+                  <div className={`w-11 h-11 rounded-lg bg-sand flex items-center justify-center ${stat.color}`}>
                     <stat.icon className="w-5 h-5" />
                   </div>
                 </div>
@@ -75,12 +75,12 @@ export function Dashboard() {
           <CardContent>
             <div className="space-y-3">
               {bookings.slice(0, 6).map((b) => (
-                <div key={b.id} className="flex items-center justify-between py-2.5 border-b border-warm-dark last:border-0">
+                <div key={b.id} className="flex items-center justify-between py-2.5 border-b border-sandstone last:border-0">
                   <div>
                     <p className="font-medium text-sm">{b.clientName}</p>
-                    <p className="text-xs text-text-light">{b.className} — {b.dogName}</p>
+                    <p className="text-xs text-slate">{b.className} — {b.dogName}</p>
                   </div>
-                  <Badge variant={b.status === "confirmed" ? "success" : b.status === "pending" ? "warm" : "destructive"}>
+                  <Badge variant={b.status === "confirmed" ? "emerald" : b.status === "pending" ? "sand" : "coral"}>
                     {b.status}
                   </Badge>
                 </div>
@@ -96,14 +96,14 @@ export function Dashboard() {
           <CardContent>
             <div className="space-y-3">
               {payments.slice(0, 6).map((p) => (
-                <div key={p.id} className="flex items-center justify-between py-2.5 border-b border-warm-dark last:border-0">
+                <div key={p.id} className="flex items-center justify-between py-2.5 border-b border-sandstone last:border-0">
                   <div>
                     <p className="font-medium text-sm">{p.clientName}</p>
-                    <p className="text-xs text-text-light">{p.className} — {formatDate(p.date)}</p>
+                    <p className="text-xs text-slate">{p.className} — {formatDate(p.date)}</p>
                   </div>
                   <div className="text-right">
                     <p className="font-semibold text-sm">{formatCurrency(p.amount)}</p>
-                    <Badge variant={p.status === "completed" ? "success" : p.status === "pending" ? "warm" : "destructive"} className="text-xs">
+                    <Badge variant={p.status === "completed" ? "emerald" : p.status === "pending" ? "sand" : "coral"} className="text-xs">
                       {p.status}
                     </Badge>
                   </div>

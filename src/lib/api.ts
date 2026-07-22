@@ -806,7 +806,7 @@ The magic happens when your dog chooses to go to their place on their own, witho
 
 ## Green Flags
 
-- Treats and toys are the primary motivators
+- Treats and toys are the forest motivators
 - Dogs look happy and engaged
 - The trainer explains the science behind the methods
 - Class sizes are limited

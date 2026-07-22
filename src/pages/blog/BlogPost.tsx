@@ -31,21 +31,21 @@ export function BlogPostPage() {
 
   if (!post) return (
     <div className="text-center py-32">
-      <h2 className="text-2xl font-bold text-primary mb-4">Post Not Found</h2>
+      <h2 className="text-2xl font-bold text-forest mb-4">Post Not Found</h2>
       <Link to="/blog"><Button>Back to Blog</Button></Link>
     </div>
   );
 
   return (
     <>
-      <section className="bg-gradient-to-br from-primary-dark to-primary py-12 md:py-16">
+      <section className="bg-gradient-to-br from-forest-dark to-forest py-12 md:py-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <Link to="/blog" className="inline-flex items-center gap-2 text-white/70 hover:text-white mb-6 text-sm">
             <ArrowLeft className="w-4 h-4" /> Back to Blog
           </Link>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
             <div className="flex items-center gap-3 mb-4">
-              <Badge variant="secondary">{post.category}</Badge>
+              <Badge variant="amber">{post.category}</Badge>
               <span className="text-white/70 text-sm flex items-center gap-1">
                 <Clock className="w-3.5 h-3.5" />{post.readTime} min read
               </span>
@@ -67,26 +67,26 @@ export function BlogPostPage() {
               const trimmed = paragraph.trim();
               if (!trimmed) return null;
               if (trimmed.startsWith("## ")) {
-                return <h2 key={i} className="font-heading text-2xl font-bold text-primary mt-10 mb-4">{trimmed.replace("## ", "")}</h2>;
+                return <h2 key={i} className="font-heading text-2xl font-bold text-forest mt-10 mb-4">{trimmed.replace("## ", "")}</h2>;
               }
               if (trimmed.startsWith("**") && trimmed.endsWith("**")) {
-                return <p key={i} className="font-semibold text-primary mt-6 mb-2">{trimmed.replace(/\*\*/g, "")}</p>;
+                return <p key={i} className="font-semibold text-forest mt-6 mb-2">{trimmed.replace(/\*\*/g, "")}</p>;
               }
               if (trimmed.startsWith("- ")) {
-                return <li key={i} className="text-text-light leading-relaxed ml-6 list-disc">{trimmed.replace("- ", "")}</li>;
+                return <li key={i} className="text-slate leading-relaxed ml-6 list-disc">{trimmed.replace("- ", "")}</li>;
               }
               if (/^\d+\.\s/.test(trimmed)) {
-                return <li key={i} className="text-text-light leading-relaxed ml-6 list-decimal">{trimmed.replace(/^\d+\.\s/, "")}</li>;
+                return <li key={i} className="text-slate leading-relaxed ml-6 list-decimal">{trimmed.replace(/^\d+\.\s/, "")}</li>;
               }
-              return <p key={i} className="text-text-light leading-relaxed mb-4">{trimmed}</p>;
+              return <p key={i} className="text-slate leading-relaxed mb-4">{trimmed}</p>;
             })}
           </div>
 
-          <div className="mt-10 pt-8 border-t border-warm-dark">
+          <div className="mt-10 pt-8 border-t border-sandstone">
             <div className="flex items-center gap-2 flex-wrap">
-              <Tag className="w-4 h-4 text-text-light" />
+              <Tag className="w-4 h-4 text-slate" />
               {post.tags.map((tag) => (
-                <Badge key={tag} variant="warm" className="text-xs">{tag}</Badge>
+                <Badge key={tag} variant="sand" className="text-xs">{tag}</Badge>
               ))}
             </div>
           </div>

@@ -31,13 +31,13 @@ export function AdminLayout() {
   };
 
   return (
-    <div className="min-h-screen flex bg-warm">
-      <aside className="w-64 bg-primary-dark text-white hidden lg:flex flex-col">
+    <div className="min-h-screen flex bg-sand">
+      <aside className="w-64 bg-forest-dark text-white hidden lg:flex flex-col">
         <div className="p-5 border-b border-white/10">
           <Link to="/" className="flex items-center gap-2">
-            <PawPrint className="w-7 h-7 text-secondary" />
+            <PawPrint className="w-7 h-7 text-amber" />
             <span className="font-heading text-lg font-bold">
-              Pawsitive<span className="text-secondary"> Admin</span>
+              Pawsitive<span className="text-amber"> Admin</span>
             </span>
           </Link>
         </div>
@@ -83,17 +83,17 @@ export function AdminLayout() {
       </aside>
 
       <div className="flex-1 flex flex-col min-h-screen">
-        <header className="bg-white border-b border-warm-dark px-6 py-4 flex items-center justify-between lg:justify-end">
+        <header className="bg-white border-b border-sandstone px-6 py-4 flex items-center justify-between lg:justify-end">
           <Link to="/" className="lg:hidden flex items-center gap-2">
-            <PawPrint className="w-6 h-6 text-primary" />
-            <span className="font-heading text-lg font-bold text-primary">Admin</span>
+            <PawPrint className="w-6 h-6 text-forest" />
+            <span className="font-heading text-lg font-bold text-forest">Admin</span>
           </Link>
           <div className="flex items-center gap-3">
             <div className="text-right">
               <p className="text-sm font-medium">{user.name}</p>
-              <p className="text-xs text-text-light">{user.email}</p>
+              <p className="text-xs text-slate">{user.email}</p>
             </div>
-            <div className="w-9 h-9 rounded-full bg-primary text-white flex items-center justify-center text-sm font-semibold">
+            <div className="w-9 h-9 rounded-full bg-forest text-white flex items-center justify-center text-sm font-semibold">
               {user.name.charAt(0)}
             </div>
           </div>

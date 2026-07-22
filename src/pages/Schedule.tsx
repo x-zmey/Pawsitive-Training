@@ -82,10 +82,10 @@ export function Schedule() {
 
   return (
     <>
-      <section className="bg-gradient-to-br from-primary-dark to-primary py-16 md:py-20">
+      <section className="bg-gradient-to-br from-forest-dark to-forest py-16 md:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-center text-white">
-            <Badge variant="secondary" className="mb-4">
+            <Badge variant="amber" className="mb-4">
               <CalendarDays className="w-3.5 h-3.5 mr-1.5" />Schedule
             </Badge>
             <h1 className="text-4xl md:text-5xl font-bold mb-4">Book a Class</h1>
@@ -102,17 +102,17 @@ export function Schedule() {
             <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }}>
               <Card className="text-center">
                 <CardContent className="p-10">
-                  <div className="w-16 h-16 bg-success/10 rounded-full flex items-center justify-center mx-auto mb-5">
-                    <CalendarDays className="w-8 h-8 text-success" />
+                  <div className="w-16 h-16 bg-emerald/10 rounded-full flex items-center justify-center mx-auto mb-5">
+                    <CalendarDays className="w-8 h-8 text-emerald" />
                   </div>
-                  <h2 className="font-heading text-2xl font-bold text-primary mb-3">Booking Submitted!</h2>
-                  <p className="text-text-light mb-6">
+                  <h2 className="font-heading text-2xl font-bold text-forest mb-3">Booking Submitted!</h2>
+                  <p className="text-slate mb-6">
                     We've received your booking request. You'll get a confirmation email within 24 hours.
                   </p>
                   <div className="flex gap-4 justify-center">
                     <Button onClick={() => setSubmitted(false)}>Book Another</Button>
                     <Link to="/payment">
-                      <Button variant="secondary">Proceed to Payment <ArrowRight className="w-4 h-4 ml-1" /></Button>
+                      <Button variant="amber">Proceed to Payment <ArrowRight className="w-4 h-4 ml-1" /></Button>
                     </Link>
                   </div>
                 </CardContent>
@@ -121,7 +121,7 @@ export function Schedule() {
           ) : (
             <Card>
               <CardHeader>
-                <CardTitle className="text-2xl text-primary">Booking Details</CardTitle>
+                <CardTitle className="text-2xl text-forest">Booking Details</CardTitle>
               </CardHeader>
               <CardContent>
                 {loading ? (
@@ -140,38 +140,38 @@ export function Schedule() {
                           </option>
                         ))}
                       </Select>
-                      {errors.classId && <p className="text-danger text-xs mt-1">{errors.classId.message}</p>}
+                      {errors.classId && <p className="text-coral text-xs mt-1">{errors.classId.message}</p>}
                     </div>
 
                     <div className="grid grid-cols-2 gap-4">
                       <div>
                         <label className="block text-sm font-medium mb-1.5">Your Name *</label>
                         <Input {...register("clientName")} placeholder="Jane Smith" />
-                        {errors.clientName && <p className="text-danger text-xs mt-1">{errors.clientName.message}</p>}
+                        {errors.clientName && <p className="text-coral text-xs mt-1">{errors.clientName.message}</p>}
                       </div>
                       <div>
                         <label className="block text-sm font-medium mb-1.5">Email *</label>
                         <Input {...register("clientEmail")} type="email" placeholder="jane@email.com" />
-                        {errors.clientEmail && <p className="text-danger text-xs mt-1">{errors.clientEmail.message}</p>}
+                        {errors.clientEmail && <p className="text-coral text-xs mt-1">{errors.clientEmail.message}</p>}
                       </div>
                     </div>
 
                     <div>
                       <label className="block text-sm font-medium mb-1.5">Phone *</label>
                       <Input {...register("clientPhone")} placeholder="(555) 123-4567" />
-                      {errors.clientPhone && <p className="text-danger text-xs mt-1">{errors.clientPhone.message}</p>}
+                      {errors.clientPhone && <p className="text-coral text-xs mt-1">{errors.clientPhone.message}</p>}
                     </div>
 
                     <div className="grid grid-cols-2 gap-4">
                       <div>
                         <label className="block text-sm font-medium mb-1.5">Dog's Name *</label>
                         <Input {...register("dogName")} placeholder="Buddy" />
-                        {errors.dogName && <p className="text-danger text-xs mt-1">{errors.dogName.message}</p>}
+                        {errors.dogName && <p className="text-coral text-xs mt-1">{errors.dogName.message}</p>}
                       </div>
                       <div>
                         <label className="block text-sm font-medium mb-1.5">Breed *</label>
                         <Input {...register("dogBreed")} placeholder="Golden Retriever" />
-                        {errors.dogBreed && <p className="text-danger text-xs mt-1">{errors.dogBreed.message}</p>}
+                        {errors.dogBreed && <p className="text-coral text-xs mt-1">{errors.dogBreed.message}</p>}
                       </div>
                     </div>
 
@@ -186,7 +186,7 @@ export function Schedule() {
                             </option>
                           ))}
                         </Select>
-                        {errors.date && <p className="text-danger text-xs mt-1">{errors.date.message}</p>}
+                        {errors.date && <p className="text-coral text-xs mt-1">{errors.date.message}</p>}
                       </div>
                       <div>
                         <label className="block text-sm font-medium mb-1.5">Preferred Time *</label>
@@ -194,7 +194,7 @@ export function Schedule() {
                           <option value="">Select a time</option>
                           {timeSlots.map((t) => <option key={t} value={t}>{t}</option>)}
                         </Select>
-                        {errors.time && <p className="text-danger text-xs mt-1">{errors.time.message}</p>}
+                        {errors.time && <p className="text-coral text-xs mt-1">{errors.time.message}</p>}
                       </div>
                     </div>
 

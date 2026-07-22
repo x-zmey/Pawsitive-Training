@@ -85,10 +85,10 @@ export function Payment() {
 
   return (
     <>
-      <section className="bg-gradient-to-br from-primary-dark to-primary py-16 md:py-20">
+      <section className="bg-gradient-to-br from-forest-dark to-forest py-16 md:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-center text-white">
-            <Badge variant="secondary" className="mb-4">
+            <Badge variant="amber" className="mb-4">
               <CreditCard className="w-3.5 h-3.5 mr-1.5" />Payment
             </Badge>
             <h1 className="text-4xl md:text-5xl font-bold mb-4">Secure Payment</h1>
@@ -105,11 +105,11 @@ export function Payment() {
             <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }}>
               <Card className="text-center">
                 <CardContent className="p-10">
-                  <div className="w-16 h-16 bg-success/10 rounded-full flex items-center justify-center mx-auto mb-5">
-                    <CheckCircle className="w-8 h-8 text-success" />
+                  <div className="w-16 h-16 bg-emerald/10 rounded-full flex items-center justify-center mx-auto mb-5">
+                    <CheckCircle className="w-8 h-8 text-emerald" />
                   </div>
-                  <h2 className="font-heading text-2xl font-bold text-primary mb-3">Payment Confirmed!</h2>
-                  <p className="text-text-light mb-6">
+                  <h2 className="font-heading text-2xl font-bold text-forest mb-3">Payment Confirmed!</h2>
+                  <p className="text-slate mb-6">
                     Your payment has been processed. You'll receive a receipt and class details via email.
                   </p>
                   <Link to="/classes">
@@ -121,7 +121,7 @@ export function Payment() {
           ) : (
             <Card>
               <CardHeader>
-                <CardTitle className="flex items-center gap-2 text-xl text-primary">
+                <CardTitle className="flex items-center gap-2 text-xl text-forest">
                   <Lock className="w-5 h-5" /> Payment Details
                 </CardTitle>
               </CardHeader>
@@ -142,22 +142,22 @@ export function Payment() {
                           </option>
                         ))}
                       </Select>
-                      {errors.bookingId && <p className="text-danger text-xs mt-1">{errors.bookingId.message}</p>}
+                      {errors.bookingId && <p className="text-coral text-xs mt-1">{errors.bookingId.message}</p>}
                     </div>
 
                     {selectedBooking && (
-                      <div className="bg-warm rounded-lg p-4 text-sm">
+                      <div className="bg-sand rounded-lg p-4 text-sm">
                         <div className="flex justify-between mb-1">
-                          <span className="text-text-light">Class</span>
+                          <span className="text-slate">Class</span>
                           <span className="font-medium">{selectedBooking.className}</span>
                         </div>
                         <div className="flex justify-between mb-1">
-                          <span className="text-text-light">Dog</span>
+                          <span className="text-slate">Dog</span>
                           <span className="font-medium">{selectedBooking.dogName}</span>
                         </div>
-                        <div className="flex justify-between pt-2 border-t border-warm-dark mt-2">
+                        <div className="flex justify-between pt-2 border-t border-sandstone mt-2">
                           <span className="font-medium">Total</span>
-                          <span className="font-bold text-primary text-lg">
+                          <span className="font-bold text-forest text-lg">
                             {formatCurrency(CLASS_PRICES[selectedBooking.classId] || 195)}
                           </span>
                         </div>
@@ -167,29 +167,29 @@ export function Payment() {
                     <div>
                       <label className="block text-sm font-medium mb-1.5">Cardholder Name *</label>
                       <Input {...register("cardName")} placeholder="Jane Smith" />
-                      {errors.cardName && <p className="text-danger text-xs mt-1">{errors.cardName.message}</p>}
+                      {errors.cardName && <p className="text-coral text-xs mt-1">{errors.cardName.message}</p>}
                     </div>
 
                     <div>
                       <label className="block text-sm font-medium mb-1.5">Card Number *</label>
                       <Input {...register("cardNumber")} placeholder="4242 4242 4242 4242" maxLength={19} />
-                      {errors.cardNumber && <p className="text-danger text-xs mt-1">{errors.cardNumber.message}</p>}
+                      {errors.cardNumber && <p className="text-coral text-xs mt-1">{errors.cardNumber.message}</p>}
                     </div>
 
                     <div className="grid grid-cols-2 gap-4">
                       <div>
                         <label className="block text-sm font-medium mb-1.5">Expiry *</label>
                         <Input {...register("expiry")} placeholder="MM/YY" maxLength={5} />
-                        {errors.expiry && <p className="text-danger text-xs mt-1">{errors.expiry.message}</p>}
+                        {errors.expiry && <p className="text-coral text-xs mt-1">{errors.expiry.message}</p>}
                       </div>
                       <div>
                         <label className="block text-sm font-medium mb-1.5">CVV *</label>
                         <Input {...register("cvv")} placeholder="123" maxLength={4} type="password" />
-                        {errors.cvv && <p className="text-danger text-xs mt-1">{errors.cvv.message}</p>}
+                        {errors.cvv && <p className="text-coral text-xs mt-1">{errors.cvv.message}</p>}
                       </div>
                     </div>
 
-                    <div className="flex items-center gap-2 text-xs text-text-light bg-warm rounded-lg p-3">
+                    <div className="flex items-center gap-2 text-xs text-slate bg-sand rounded-lg p-3">
                       <Lock className="w-3.5 h-3.5 shrink-0" />
                       <span>Your payment information is encrypted and secure. This is a demo — no real charges will be made.</span>
                     </div>

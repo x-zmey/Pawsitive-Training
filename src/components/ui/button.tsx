@@ -4,16 +4,16 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center whitespace-nowrap rounded-lg text-sm font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 cursor-pointer",
+  "inline-flex items-center justify-center whitespace-nowrap rounded-lg text-sm font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 cursor-pointer",
   {
     variants: {
       variant: {
-        default: "bg-primary text-white hover:bg-primary-light shadow-md hover:shadow-lg",
-        secondary: "bg-secondary text-white hover:bg-secondary-light shadow-md hover:shadow-lg",
-        outline: "border-2 border-primary text-primary hover:bg-primary hover:text-white",
-        ghost: "hover:bg-warm text-text",
-        destructive: "bg-danger text-white hover:bg-red-700",
-        link: "text-primary underline-offset-4 hover:underline",
+        default: "bg-forest text-white hover:bg-forest-light shadow-md hover:shadow-lg",
+        amber: "bg-amber text-white hover:bg-amber-light shadow-md hover:shadow-lg",
+        outline: "border-2 border-forest text-forest hover:bg-forest hover:text-white",
+        ghost: "hover:bg-sand text-charcoal",
+        destructive: "bg-coral text-white hover:bg-red-700",
+        link: "text-forest underline-offset-4 hover:underline",
       },
       size: {
         default: "h-10 px-5 py-2",

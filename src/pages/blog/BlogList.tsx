@@ -22,10 +22,10 @@ export function BlogList() {
 
   return (
     <>
-      <section className="bg-gradient-to-br from-primary-dark to-primary py-16 md:py-20">
+      <section className="bg-gradient-to-br from-forest-dark to-forest py-16 md:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-center text-white">
-            <Badge variant="secondary" className="mb-4">Blog</Badge>
+            <Badge variant="amber" className="mb-4">Blog</Badge>
             <h1 className="text-4xl md:text-5xl font-bold mb-4">Training Tips & Insights</h1>
             <p className="text-white/80 text-lg max-w-2xl mx-auto">
               Expert advice on dog training, behavior, and building the best relationship with your four-legged companion.
@@ -60,18 +60,18 @@ export function BlogList() {
                         </div>
                         <CardContent className="p-8 flex flex-col justify-center">
                           <div className="flex items-center gap-2 mb-3">
-                            <Badge variant="accent">{featured.category}</Badge>
-                            <span className="text-text-light text-sm flex items-center gap-1">
+                            <Badge variant="cream">{featured.category}</Badge>
+                            <span className="text-slate text-sm flex items-center gap-1">
                               <Clock className="w-3.5 h-3.5" />{featured.readTime} min read
                             </span>
                           </div>
-                          <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary mb-3 group-hover:text-secondary transition-colors">
+                          <h2 className="font-heading text-2xl md:text-3xl font-bold text-forest mb-3 group-hover:text-amber transition-colors">
                             {featured.title}
                           </h2>
-                          <p className="text-text-light leading-relaxed mb-4">{featured.excerpt}</p>
+                          <p className="text-slate leading-relaxed mb-4">{featured.excerpt}</p>
                           <div className="flex items-center justify-between">
-                            <span className="text-sm text-text-light">{featured.author} &middot; {formatDate(featured.date)}</span>
-                            <span className="text-primary font-medium text-sm flex items-center gap-1 group-hover:text-secondary transition-colors">
+                            <span className="text-sm text-slate">{featured.author} &middot; {formatDate(featured.date)}</span>
+                            <span className="text-forest font-medium text-sm flex items-center gap-1 group-hover:text-amber transition-colors">
                               Read More <ArrowRight className="w-4 h-4" />
                             </span>
                           </div>
@@ -97,16 +97,16 @@ export function BlogList() {
                         </div>
                         <CardContent className="p-6 flex-1 flex flex-col">
                           <div className="flex items-center gap-2 mb-2">
-                            <Badge variant="accent" className="text-xs">{post.category}</Badge>
-                            <span className="text-text-light text-xs flex items-center gap-1">
+                            <Badge variant="cream" className="text-xs">{post.category}</Badge>
+                            <span className="text-slate text-xs flex items-center gap-1">
                               <Clock className="w-3 h-3" />{post.readTime} min
                             </span>
                           </div>
-                          <h3 className="font-heading text-lg font-semibold mb-2 group-hover:text-secondary transition-colors flex-1">
+                          <h3 className="font-heading text-lg font-semibold mb-2 group-hover:text-amber transition-colors flex-1">
                             {post.title}
                           </h3>
-                          <p className="text-text-light text-sm line-clamp-2 mb-3">{post.excerpt}</p>
-                          <span className="text-xs text-text-light">{formatDate(post.date)}</span>
+                          <p className="text-slate text-sm line-clamp-2 mb-3">{post.excerpt}</p>
+                          <span className="text-xs text-slate">{formatDate(post.date)}</span>
                         </CardContent>
                       </Card>
                     </Link>

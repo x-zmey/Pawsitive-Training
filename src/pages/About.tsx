@@ -10,7 +10,7 @@ export function About() {
   return (
     <>
       {/* Hero */}
-      <section className="bg-gradient-to-br from-primary-dark to-primary py-16 md:py-24">
+      <section className="bg-gradient-to-br from-forest-dark to-forest py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -18,7 +18,7 @@ export function About() {
             transition={{ duration: 0.6 }}
             className="text-center text-white"
           >
-            <Badge variant="secondary" className="mb-4">About Us</Badge>
+            <Badge variant="amber" className="mb-4">About Us</Badge>
             <h1 className="text-4xl md:text-5xl font-bold mb-4">Meet Dr. Emily Hartwell</h1>
             <p className="text-white/80 text-lg max-w-2xl mx-auto">
               CPDT-KA, KPA CTP, Fear Free Certified Professional
@@ -38,7 +38,7 @@ export function About() {
                   alt="Dr. Emily Hartwell with a dog"
                   className="rounded-2xl shadow-xl w-full h-[500px] object-cover"
                 />
-                <div className="absolute -bottom-6 -right-6 bg-secondary text-white rounded-xl p-5 shadow-xl">
+                <div className="absolute -bottom-6 -right-6 bg-amber text-white rounded-xl p-5 shadow-xl">
                   <p className="text-3xl font-bold">15+</p>
                   <p className="text-sm">Years of Experience</p>
                 </div>
@@ -47,11 +47,11 @@ export function About() {
 
             <ScrollReveal direction="right">
               <div>
-                <Badge variant="accent" className="mb-4">My Story</Badge>
-                <h2 className="text-3xl md:text-4xl font-bold text-primary mb-6">
+                <Badge variant="cream" className="mb-4">My Story</Badge>
+                <h2 className="text-3xl md:text-4xl font-bold text-forest mb-6">
                   A Lifelong Passion for Dogs
                 </h2>
-                <div className="space-y-4 text-text-light leading-relaxed">
+                <div className="space-y-4 text-slate leading-relaxed">
                   <p>
                     My journey into dog training began with a fearful rescue Labrador named Max.
                     Traditional trainers told me he needed a "firm hand," but something about that
@@ -80,12 +80,12 @@ export function About() {
       </section>
 
       {/* Credentials */}
-      <section className="py-16 md:py-24 bg-warm">
+      <section className="py-16 md:py-24 bg-sand">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <div className="text-center max-w-2xl mx-auto mb-12">
-              <Badge variant="accent" className="mb-4">Credentials</Badge>
-              <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">
+              <Badge variant="cream" className="mb-4">Credentials</Badge>
+              <h2 className="text-3xl md:text-4xl font-bold text-forest mb-4">
                 Education & Certifications
               </h2>
             </div>
@@ -133,12 +133,12 @@ export function About() {
               <ScrollReveal key={cred.title} delay={i * 0.1}>
                 <Card className="h-full hover:shadow-lg transition-shadow group">
                   <CardContent className="p-6">
-                    <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-secondary/10 transition-colors">
-                      <cred.icon className="w-6 h-6 text-primary group-hover:text-secondary transition-colors" />
+                    <div className="w-12 h-12 rounded-xl bg-forest/10 flex items-center justify-center mb-4 group-hover:bg-amber/10 transition-colors">
+                      <cred.icon className="w-6 h-6 text-forest group-hover:text-amber transition-colors" />
                     </div>
                     <h3 className="font-heading text-lg font-semibold mb-1">{cred.title}</h3>
-                    <p className="text-secondary text-sm font-medium mb-2">{cred.subtitle}</p>
-                    <p className="text-text-light text-sm">{cred.desc}</p>
+                    <p className="text-amber text-sm font-medium mb-2">{cred.subtitle}</p>
+                    <p className="text-slate text-sm">{cred.desc}</p>
                   </CardContent>
                 </Card>
               </ScrollReveal>
@@ -153,11 +153,11 @@ export function About() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <ScrollReveal>
               <div>
-                <Badge variant="accent" className="mb-4">Philosophy</Badge>
-                <h2 className="text-3xl md:text-4xl font-bold text-primary mb-6">
+                <Badge variant="cream" className="mb-4">Philosophy</Badge>
+                <h2 className="text-3xl md:text-4xl font-bold text-forest mb-6">
                   Training Built on Trust
                 </h2>
-                <div className="space-y-4 text-text-light leading-relaxed">
+                <div className="space-y-4 text-slate leading-relaxed">
                   <p>
                     I believe every dog deserves to feel safe during training. Fear and pain have no
                     place in the learning process. When dogs feel secure, they learn faster, retain
@@ -172,9 +172,9 @@ export function About() {
                     { title: "Family Involvement", desc: "The whole family learns together" },
                     { title: "Lifelong Learning", desc: "Training doesn't end when class does" },
                   ].map((pillar) => (
-                    <div key={pillar.title} className="p-4 rounded-xl bg-warm">
-                      <h4 className="font-heading font-semibold text-primary mb-1">{pillar.title}</h4>
-                      <p className="text-text-light text-sm">{pillar.desc}</p>
+                    <div key={pillar.title} className="p-4 rounded-xl bg-sand">
+                      <h4 className="font-heading font-semibold text-forest mb-1">{pillar.title}</h4>
+                      <p className="text-slate text-sm">{pillar.desc}</p>
                     </div>
                   ))}
                 </div>
@@ -193,7 +193,7 @@ export function About() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-gradient-to-r from-secondary to-secondary-light">
+      <section className="py-16 bg-gradient-to-r from-amber to-amber-light">
         <div className="max-w-3xl mx-auto px-4 text-center text-white">
           <ScrollReveal>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Let's Work Together</h2>
@@ -201,7 +201,7 @@ export function About() {
               Ready to start your dog's training journey? I'd love to meet you and your pup.
             </p>
             <Link to="/schedule">
-              <Button size="xl" className="bg-white text-secondary hover:bg-white/90">
+              <Button size="xl" className="bg-white text-amber hover:bg-white/90">
                 Schedule a Consultation
               </Button>
             </Link>

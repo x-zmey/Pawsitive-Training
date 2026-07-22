@@ -32,7 +32,7 @@ export function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-primary-dark via-primary to-primary-light min-h-[90vh] flex items-center">
+      <section className="relative overflow-hidden bg-gradient-to-br from-forest-dark via-forest to-forest-light min-h-[90vh] flex items-center">
         <div className="absolute inset-0 opacity-20">
           <img
             src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=1920&h=1080&fit=crop"
@@ -40,7 +40,7 @@ export function Home() {
             className="w-full h-full object-cover"
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-r from-primary-dark/90 to-primary/70" />
+        <div className="absolute inset-0 bg-gradient-to-r from-forest-dark/90 to-forest/70" />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -49,16 +49,16 @@ export function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: "easeOut" }}
             >
-              <Badge variant="secondary" className="mb-6 text-sm px-4 py-1.5">
+              <Badge variant="amber" className="mb-6 text-sm px-4 py-1.5">
                 <Sparkles className="w-3.5 h-3.5 mr-1.5" />
                 Fear-Free Certified Trainer
               </Badge>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
                 Train with{" "}
-                <span className="text-secondary">Kindness,</span>
+                <span className="text-amber">Kindness,</span>
                 <br />
                 Achieve with{" "}
-                <span className="text-accent">Confidence</span>
+                <span className="text-cream">Confidence</span>
               </h1>
               <p className="text-lg text-white/80 mb-8 max-w-lg leading-relaxed">
                 Science-based, fear-free dog training for family pets and competition champions.
@@ -66,7 +66,7 @@ export function Home() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link to="/schedule">
-                  <Button size="xl" variant="secondary" className="w-full sm:w-auto">
+                  <Button size="xl" variant="amber" className="w-full sm:w-auto">
                     Book Your First Class
                     <ArrowRight className="w-5 h-5 ml-2" />
                   </Button>
@@ -93,19 +93,19 @@ export function Home() {
                 />
                 <div className="absolute -bottom-6 -left-6 bg-white rounded-xl p-4 shadow-xl">
                   <div className="flex items-center gap-3">
-                    <div className="w-12 h-12 bg-success/10 rounded-full flex items-center justify-center">
-                      <Trophy className="w-6 h-6 text-success" />
+                    <div className="w-12 h-12 bg-emerald/10 rounded-full flex items-center justify-center">
+                      <Trophy className="w-6 h-6 text-emerald" />
                     </div>
                     <div>
                       <p className="font-bold text-lg">500+</p>
-                      <p className="text-text-light text-sm">Dogs Trained</p>
+                      <p className="text-slate text-sm">Dogs Trained</p>
                     </div>
                   </div>
                 </div>
                 <div className="absolute -top-4 -right-4 bg-white rounded-xl p-4 shadow-xl">
                   <div className="flex items-center gap-2">
                     {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-4 h-4 fill-secondary text-secondary" />
+                      <Star key={i} className="w-4 h-4 fill-amber text-amber" />
                     ))}
                   </div>
                   <p className="text-sm font-medium mt-1">4.9 / 5 Rating</p>
@@ -117,7 +117,7 @@ export function Home() {
       </section>
 
       {/* Stats Bar */}
-      <section className="bg-white border-b border-warm-dark">
+      <section className="bg-white border-b border-sandstone">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
@@ -128,9 +128,9 @@ export function Home() {
             ].map((stat, i) => (
               <ScrollReveal key={stat.label} delay={i * 0.1}>
                 <div className="text-center">
-                  <stat.icon className="w-8 h-8 text-secondary mx-auto mb-2" />
-                  <p className="text-2xl md:text-3xl font-bold text-primary font-heading">{stat.number}</p>
-                  <p className="text-sm text-text-light mt-1">{stat.label}</p>
+                  <stat.icon className="w-8 h-8 text-amber mx-auto mb-2" />
+                  <p className="text-2xl md:text-3xl font-bold text-forest font-heading">{stat.number}</p>
+                  <p className="text-sm text-slate mt-1">{stat.label}</p>
                 </div>
               </ScrollReveal>
             ))}
@@ -139,15 +139,15 @@ export function Home() {
       </section>
 
       {/* Features / Why Choose Us */}
-      <section className="py-16 md:py-24 bg-warm">
+      <section className="py-16 md:py-24 bg-sand">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <div className="text-center max-w-2xl mx-auto mb-12">
-              <Badge variant="accent" className="mb-4">Our Approach</Badge>
-              <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">
+              <Badge variant="cream" className="mb-4">Our Approach</Badge>
+              <h2 className="text-3xl md:text-4xl font-bold text-forest mb-4">
                 Why Fear-Free Training?
               </h2>
-              <p className="text-text-light leading-relaxed">
+              <p className="text-slate leading-relaxed">
                 Modern science proves that dogs learn best when they feel safe. Our methods build
                 trust, strengthen your bond, and produce reliable results that last a lifetime.
               </p>
@@ -175,11 +175,11 @@ export function Home() {
               <ScrollReveal key={feature.title} delay={i * 0.15}>
                 <Card className="h-full hover:shadow-lg transition-shadow duration-300 border-transparent bg-white group">
                   <CardContent className="p-8">
-                    <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-5 group-hover:bg-secondary/10 transition-colors">
-                      <feature.icon className="w-7 h-7 text-primary group-hover:text-secondary transition-colors" />
+                    <div className="w-14 h-14 rounded-xl bg-forest/10 flex items-center justify-center mb-5 group-hover:bg-amber/10 transition-colors">
+                      <feature.icon className="w-7 h-7 text-forest group-hover:text-amber transition-colors" />
                     </div>
                     <h3 className="font-heading text-xl font-semibold mb-3">{feature.title}</h3>
-                    <p className="text-text-light leading-relaxed">{feature.description}</p>
+                    <p className="text-slate leading-relaxed">{feature.description}</p>
                   </CardContent>
                 </Card>
               </ScrollReveal>
@@ -193,11 +193,11 @@ export function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <div className="text-center max-w-2xl mx-auto mb-12">
-              <Badge variant="accent" className="mb-4">Getting Started</Badge>
-              <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">
+              <Badge variant="cream" className="mb-4">Getting Started</Badge>
+              <h2 className="text-3xl md:text-4xl font-bold text-forest mb-4">
                 How It Works
               </h2>
-              <p className="text-text-light">
+              <p className="text-slate">
                 Getting started is easy. In just four steps, you and your dog will be on the path to a better relationship.
               </p>
             </div>
@@ -212,11 +212,11 @@ export function Home() {
             ].map((item, i) => (
               <ScrollReveal key={item.step} delay={i * 0.12}>
                 <div className="text-center group">
-                  <div className="w-16 h-16 rounded-full bg-primary text-white flex items-center justify-center text-xl font-bold mx-auto mb-5 group-hover:bg-secondary transition-colors duration-300">
+                  <div className="w-16 h-16 rounded-full bg-forest text-white flex items-center justify-center text-xl font-bold mx-auto mb-5 group-hover:bg-amber transition-colors duration-300">
                     {item.step}
                   </div>
                   <h3 className="font-heading text-lg font-semibold mb-2">{item.title}</h3>
-                  <p className="text-text-light text-sm leading-relaxed">{item.desc}</p>
+                  <p className="text-slate text-sm leading-relaxed">{item.desc}</p>
                 </div>
               </ScrollReveal>
             ))}
@@ -225,13 +225,13 @@ export function Home() {
       </section>
 
       {/* Popular Classes */}
-      <section className="py-16 md:py-24 bg-warm">
+      <section className="py-16 md:py-24 bg-sand">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-12">
               <div>
-                <Badge variant="accent" className="mb-4">Programs</Badge>
-                <h2 className="text-3xl md:text-4xl font-bold text-primary">Popular Classes</h2>
+                <Badge variant="cream" className="mb-4">Programs</Badge>
+                <h2 className="text-3xl md:text-4xl font-bold text-forest">Popular Classes</h2>
               </div>
               <Link to="/classes">
                 <Button variant="outline">
@@ -258,17 +258,17 @@ export function Home() {
                         alt={cls.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
-                      <Badge className="absolute top-3 left-3" variant={cls.category === "competition" ? "secondary" : "default"}>
+                      <Badge className="absolute top-3 left-3" variant={cls.category === "competition" ? "amber" : "default"}>
                         {cls.category}
                       </Badge>
                     </div>
                     <CardContent className="p-6 flex-1 flex flex-col">
                       <h3 className="font-heading text-xl font-semibold mb-2">{cls.title}</h3>
-                      <p className="text-text-light text-sm mb-4 flex-1">{cls.description}</p>
+                      <p className="text-slate text-sm mb-4 flex-1">{cls.description}</p>
                       <div className="flex items-center justify-between">
                         <div>
-                          <span className="text-2xl font-bold text-primary">{formatCurrency(cls.price)}</span>
-                          <span className="text-text-light text-sm ml-1">/ {cls.sessions} sessions</span>
+                          <span className="text-2xl font-bold text-forest">{formatCurrency(cls.price)}</span>
+                          <span className="text-slate text-sm ml-1">/ {cls.sessions} sessions</span>
                         </div>
                         <Link to={`/classes/${cls.slug}`}>
                           <Button size="sm">Details</Button>
@@ -288,11 +288,11 @@ export function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <div className="text-center max-w-2xl mx-auto mb-12">
-              <Badge variant="accent" className="mb-4">Testimonials</Badge>
-              <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">
+              <Badge variant="cream" className="mb-4">Testimonials</Badge>
+              <h2 className="text-3xl md:text-4xl font-bold text-forest mb-4">
                 What Our Clients Say
               </h2>
-              <p className="text-text-light">
+              <p className="text-slate">
                 Real stories from real dog owners who've experienced the Pawsitive difference.
               </p>
             </div>
@@ -310,14 +310,14 @@ export function Home() {
                 <div className="flex gap-6">
                   {testimonials.map((t) => (
                     <div key={t.id} className="flex-[0_0_100%] sm:flex-[0_0_50%] lg:flex-[0_0_33.333%] min-w-0">
-                      <Card className="h-full bg-warm border-transparent">
+                      <Card className="h-full bg-sand border-transparent">
                         <CardContent className="p-6">
                           <div className="flex gap-1 mb-4">
                             {[...Array(t.rating)].map((_, i) => (
-                              <Star key={i} className="w-4 h-4 fill-secondary text-secondary" />
+                              <Star key={i} className="w-4 h-4 fill-amber text-amber" />
                             ))}
                           </div>
-                          <p className="text-text leading-relaxed mb-5 italic">"{t.text}"</p>
+                          <p className="text-charcoal leading-relaxed mb-5 italic">"{t.text}"</p>
                           <div className="flex items-center gap-3">
                             <img
                               src={t.image}
@@ -326,7 +326,7 @@ export function Home() {
                             />
                             <div>
                               <p className="font-semibold text-sm">{t.name}</p>
-                              <p className="text-text-light text-xs">Owner of {t.dogName}</p>
+                              <p className="text-slate text-xs">Owner of {t.dogName}</p>
                             </div>
                           </div>
                         </CardContent>
@@ -338,14 +338,14 @@ export function Home() {
               <div className="flex justify-center gap-3 mt-8">
                 <button
                   onClick={() => emblaApi?.scrollPrev()}
-                  className="w-10 h-10 rounded-full border border-warm-dark flex items-center justify-center hover:bg-warm transition-colors"
+                  className="w-10 h-10 rounded-full border border-sandstone flex items-center justify-center hover:bg-sand transition-colors"
                   aria-label="Previous testimonial"
                 >
                   <ChevronLeft className="w-5 h-5" />
                 </button>
                 <button
                   onClick={() => emblaApi?.scrollNext()}
-                  className="w-10 h-10 rounded-full border border-warm-dark flex items-center justify-center hover:bg-warm transition-colors"
+                  className="w-10 h-10 rounded-full border border-sandstone flex items-center justify-center hover:bg-sand transition-colors"
                   aria-label="Next testimonial"
                 >
                   <ChevronRight className="w-5 h-5" />
@@ -357,15 +357,15 @@ export function Home() {
       </section>
 
       {/* Pricing */}
-      <section className="py-16 md:py-24 bg-warm">
+      <section className="py-16 md:py-24 bg-sand">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <div className="text-center max-w-2xl mx-auto mb-12">
-              <Badge variant="accent" className="mb-4">Pricing</Badge>
-              <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">
+              <Badge variant="cream" className="mb-4">Pricing</Badge>
+              <h2 className="text-3xl md:text-4xl font-bold text-forest mb-4">
                 Transparent Pricing
               </h2>
-              <p className="text-text-light">
+              <p className="text-slate">
                 Invest in your dog's future. Every class includes personalized attention, take-home materials, and ongoing email support.
               </p>
             </div>
@@ -399,29 +399,29 @@ export function Home() {
               },
             ].map((plan, i) => (
               <ScrollReveal key={plan.title} delay={i * 0.1}>
-                <Card className={`h-full relative ${plan.popular ? "border-2 border-secondary shadow-lg scale-[1.02]" : ""}`}>
+                <Card className={`h-full relative ${plan.popular ? "border-2 border-amber shadow-lg scale-[1.02]" : ""}`}>
                   {plan.popular && (
                     <div className="absolute -top-3 left-1/2 -translate-x-1/2">
-                      <Badge variant="secondary" className="px-4">Most Popular</Badge>
+                      <Badge variant="amber" className="px-4">Most Popular</Badge>
                     </div>
                   )}
                   <CardContent className="p-8">
                     <h3 className="font-heading text-xl font-semibold mb-2">{plan.title}</h3>
-                    <p className="text-text-light text-sm mb-5">{plan.description}</p>
+                    <p className="text-slate text-sm mb-5">{plan.description}</p>
                     <div className="mb-6">
-                      <span className="text-text-light text-sm">{plan.period} </span>
-                      <span className="text-4xl font-bold text-primary">${plan.price}</span>
+                      <span className="text-slate text-sm">{plan.period} </span>
+                      <span className="text-4xl font-bold text-forest">${plan.price}</span>
                     </div>
                     <ul className="space-y-3 mb-8">
                       {plan.features.map((f) => (
                         <li key={f} className="flex items-center gap-2.5 text-sm">
-                          <CheckCircle className="w-4 h-4 text-success shrink-0" />
+                          <CheckCircle className="w-4 h-4 text-emerald shrink-0" />
                           {f}
                         </li>
                       ))}
                     </ul>
                     <Link to="/schedule">
-                      <Button className="w-full" variant={plan.popular ? "secondary" : "default"}>
+                      <Button className="w-full" variant={plan.popular ? "amber" : "default"}>
                         Get Started
                       </Button>
                     </Link>
@@ -438,8 +438,8 @@ export function Home() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <div className="text-center mb-12">
-              <Badge variant="accent" className="mb-4">FAQ</Badge>
-              <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">
+              <Badge variant="cream" className="mb-4">FAQ</Badge>
+              <h2 className="text-3xl md:text-4xl font-bold text-forest mb-4">
                 Frequently Asked Questions
               </h2>
             </div>
@@ -463,7 +463,7 @@ export function Home() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 md:py-24 bg-gradient-to-r from-primary-dark to-primary relative overflow-hidden">
+      <section className="py-16 md:py-24 bg-gradient-to-r from-forest-dark to-forest relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <img
             src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=1920&h=600&fit=crop"
@@ -482,7 +482,7 @@ export function Home() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link to="/schedule">
-                <Button size="xl" variant="secondary">
+                <Button size="xl" variant="amber">
                   Book a Free Consultation
                   <ArrowRight className="w-5 h-5 ml-2" />
                 </Button>
@@ -503,13 +503,13 @@ export function Home() {
 function FAQItem({ question, answer }: { question: string; answer: string }) {
   const [open, setOpen] = useState(false);
   return (
-    <div className="border border-warm-dark rounded-xl overflow-hidden">
+    <div className="border border-sandstone rounded-xl overflow-hidden">
       <button
         onClick={() => setOpen(!open)}
-        className="w-full flex items-center justify-between p-5 text-left hover:bg-warm/50 transition-colors"
+        className="w-full flex items-center justify-between p-5 text-left hover:bg-sand/50 transition-colors"
       >
         <span className="font-medium pr-4">{question}</span>
-        <Users className={`w-5 h-5 text-primary shrink-0 transition-transform ${open ? "rotate-45" : ""}`} />
+        <Users className={`w-5 h-5 text-forest shrink-0 transition-transform ${open ? "rotate-45" : ""}`} />
       </button>
       {open && (
         <motion.div
@@ -517,7 +517,7 @@ function FAQItem({ question, answer }: { question: string; answer: string }) {
           animate={{ height: "auto", opacity: 1 }}
           className="px-5 pb-5"
         >
-          <p className="text-text-light leading-relaxed">{answer}</p>
+          <p className="text-slate leading-relaxed">{answer}</p>
         </motion.div>
       )}
     </div>

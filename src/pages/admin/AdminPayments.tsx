@@ -20,7 +20,7 @@ export function AdminPayments() {
   return (
     <div>
       <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
-        <h1 className="font-heading text-2xl md:text-3xl font-bold text-primary mb-6">Payments</h1>
+        <h1 className="font-heading text-2xl md:text-3xl font-bold text-forest mb-6">Payments</h1>
       </motion.div>
 
       {loading ? (
@@ -40,7 +40,7 @@ export function AdminPayments() {
             ].map((stat) => (
               <Card key={stat.label}>
                 <CardContent className="p-5">
-                  <p className="text-sm text-text-light">{stat.label}</p>
+                  <p className="text-sm text-slate">{stat.label}</p>
                   <p className="text-2xl font-bold mt-1">{stat.value}</p>
                 </CardContent>
               </Card>
@@ -55,18 +55,18 @@ export function AdminPayments() {
               <div className="overflow-x-auto">
                 <table className="w-full text-sm">
                   <thead>
-                    <tr className="border-b border-warm-dark">
-                      <th className="text-left py-3 px-2 font-medium text-text-light">Client</th>
-                      <th className="text-left py-3 px-2 font-medium text-text-light">Class</th>
-                      <th className="text-left py-3 px-2 font-medium text-text-light">Date</th>
-                      <th className="text-left py-3 px-2 font-medium text-text-light">Method</th>
-                      <th className="text-right py-3 px-2 font-medium text-text-light">Amount</th>
-                      <th className="text-right py-3 px-2 font-medium text-text-light">Status</th>
+                    <tr className="border-b border-sandstone">
+                      <th className="text-left py-3 px-2 font-medium text-slate">Client</th>
+                      <th className="text-left py-3 px-2 font-medium text-slate">Class</th>
+                      <th className="text-left py-3 px-2 font-medium text-slate">Date</th>
+                      <th className="text-left py-3 px-2 font-medium text-slate">Method</th>
+                      <th className="text-right py-3 px-2 font-medium text-slate">Amount</th>
+                      <th className="text-right py-3 px-2 font-medium text-slate">Status</th>
                     </tr>
                   </thead>
                   <tbody>
                     {payments.map((p) => (
-                      <tr key={p.id} className="border-b border-warm-dark last:border-0 hover:bg-warm/50">
+                      <tr key={p.id} className="border-b border-sandstone last:border-0 hover:bg-sand/50">
                         <td className="py-3 px-2 font-medium">{p.clientName}</td>
                         <td className="py-3 px-2">{p.className}</td>
                         <td className="py-3 px-2">{formatDate(p.date)}</td>
@@ -76,7 +76,7 @@ export function AdminPayments() {
                         </td>
                         <td className="py-3 px-2 text-right font-semibold">{formatCurrency(p.amount)}</td>
                         <td className="py-3 px-2 text-right">
-                          <Badge variant={p.status === "completed" ? "success" : p.status === "pending" ? "warm" : "destructive"}>
+                          <Badge variant={p.status === "completed" ? "emerald" : p.status === "pending" ? "sand" : "coral"}>
                             {p.status}
                           </Badge>
                         </td>

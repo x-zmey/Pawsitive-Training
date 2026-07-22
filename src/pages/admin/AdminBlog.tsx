@@ -73,7 +73,7 @@ export function AdminBlog() {
     <div>
       <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
         <div className="flex items-center justify-between mb-6">
-          <h1 className="font-heading text-2xl md:text-3xl font-bold text-primary">Blog Posts</h1>
+          <h1 className="font-heading text-2xl md:text-3xl font-bold text-forest">Blog Posts</h1>
           <Button onClick={() => setShowForm(!showForm)}>
             <Plus className="w-4 h-4 mr-1.5" />
             New Post
@@ -123,13 +123,13 @@ export function AdminBlog() {
         <Card>
           <CardContent className="p-0">
             {posts.map((post) => (
-              <div key={post.id} className="flex items-center gap-4 p-4 border-b border-warm-dark last:border-0 hover:bg-warm/50">
+              <div key={post.id} className="flex items-center gap-4 p-4 border-b border-sandstone last:border-0 hover:bg-sand/50">
                 <img src={post.image} alt={post.title} className="w-16 h-12 rounded-lg object-cover shrink-0" />
                 <div className="flex-1 min-w-0">
                   <h3 className="font-medium text-sm truncate">{post.title}</h3>
                   <div className="flex items-center gap-2 mt-1">
-                    <Badge variant="accent" className="text-xs">{post.category}</Badge>
-                    <span className="text-xs text-text-light">{formatDate(post.date)}</span>
+                    <Badge variant="cream" className="text-xs">{post.category}</Badge>
+                    <span className="text-xs text-slate">{formatDate(post.date)}</span>
                   </div>
                 </div>
                 <Button size="sm" variant="destructive" onClick={() => handleDelete(post.id)}>

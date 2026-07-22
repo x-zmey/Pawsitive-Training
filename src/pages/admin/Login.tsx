@@ -28,7 +28,7 @@ export function AdminLogin() {
   };
 
   return (
-    <div className="min-h-screen bg-warm flex items-center justify-center px-4">
+    <div className="min-h-screen bg-sand flex items-center justify-center px-4">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -36,12 +36,12 @@ export function AdminLogin() {
       >
         <div className="text-center mb-8">
           <Link to="/" className="inline-flex items-center gap-2 mb-6">
-            <PawPrint className="w-10 h-10 text-primary" />
-            <span className="font-heading text-2xl font-bold text-primary">
-              Pawsitive<span className="text-secondary"> Training</span>
+            <PawPrint className="w-10 h-10 text-forest" />
+            <span className="font-heading text-2xl font-bold text-forest">
+              Pawsitive<span className="text-amber"> Training</span>
             </span>
           </Link>
-          <h1 className="font-heading text-2xl font-bold text-primary">Admin Login</h1>
+          <h1 className="font-heading text-2xl font-bold text-forest">Admin Login</h1>
         </div>
 
         <Card>
@@ -74,7 +74,7 @@ export function AdminLogin() {
                 {loading ? "Signing in..." : "Sign In"}
               </Button>
             </form>
-            <p className="text-xs text-text-light text-center mt-4">
+            <p className="text-xs text-slate text-center mt-4">
               Demo credentials: admin@pawsitive.com / admin123
             </p>
           </CardContent>
