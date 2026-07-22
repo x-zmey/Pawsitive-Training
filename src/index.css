@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2d5a3d;
+  --color-primary-light: #3d7a52;
+  --color-primary-dark: #1e3d29;
+  --color-secondary: #c17f3e;
+  --color-secondary-light: #d4994f;
+  --color-accent: #e8d5b7;
+  --color-warm: #f5f0e8;
+  --color-warm-dark: #e8dfd1;
+  --color-text: #2c2c2c;
+  --color-text-light: #6b6b6b;
+  --color-danger: #dc3545;
+  --color-success: #28a745;
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 0 0% 17%;
+  --card: 36 38% 95%;
+  --card-foreground: 0 0% 17%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 17%;
+  --primary: 145 33% 27%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 30 55% 51%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 36 38% 95%;
+  --muted-foreground: 0 0% 42%;
+  --accent: 36 55% 82%;
+  --accent-foreground: 0 0% 17%;
+  --destructive: 354 70% 54%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 36 20% 85%;
+  --input: 36 20% 85%;
+  --ring: 145 33% 27%;
+  --radius: 0.5rem;
+}
